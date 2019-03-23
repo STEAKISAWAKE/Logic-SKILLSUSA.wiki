@@ -8,7 +8,7 @@ There are many logic gates:
 * **Or**: _returns true if one input is true and even if both inputs are true_
 * **Xor**: _Very specific or, if the two inputs are both true then it returns false. But if only one is active it returns true_
 * **Nor**: _Negated or_
-* **Not **: _Flips the input to the opposite and outputs the result_
+* **Not**: _Flips the input to the opposite and outputs the result_
 * **Display**: _Shows if the current input is true or false_
 * **Bintiger**: _Converts the current inputs to binary and displays them as a number_
 * **Answer**: _Provides a output of true or false_
