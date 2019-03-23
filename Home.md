@@ -9,4 +9,5 @@ Logic can simulate logic gate circuits. It can save these circuits in files to s
 
 # Where do I get this application?
 Google Play Store: Not Released Yet.
+
 Steam VR: Not started yet. 
