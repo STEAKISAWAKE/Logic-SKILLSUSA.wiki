@@ -1,7 +1,7 @@
-## What is a logic gate?
+# What is a logic gate?
 A logic gate is a simple true or false type of circuitry. Most of them have two inputs and one output.
 
-# What types of logic gates are in the game?
+## What types of logic gates are in the game?
 There are many logic gates:
 * **And**: _Both inputs must be true to get a true output_
 * **Nand**: _Negated and gate_
