@@ -5,7 +5,7 @@ Unity Engine
 
 ARCore : This application runs on ARCore, which is provided by Google LLC and governed by the Google Privacy Policy.
 
-SerializeHelper by Cherno
+[SerializeHelper](https://forum.unity.com/threads/serializehelper-free-save-and-load-utility-de-serialize-all-objects-in-your-scene.338148/) by Cherno
 
 ### Music
 Relaxing Piano Music Kevin MacLeod (incompetech.com)
