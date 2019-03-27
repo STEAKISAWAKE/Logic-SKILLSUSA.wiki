@@ -1,5 +1,5 @@
 ## What platforms is this game made for?
-* The game is made for mostly Android. 
+* The game is made for Android. 
 * There is a port to SteamVR planned as well.
 
 ## Where is iOS on that list?
