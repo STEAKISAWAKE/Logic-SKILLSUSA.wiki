@@ -12,4 +12,4 @@
 Will only run on android 7.1+.
 
 ### Vive: Yet to be tested but is planned to run well even on lower end devices due to lack of many graphically intensive features.
-(I mean if it runs well on a phone, I expect a ported version to SteamVR I suspect it would run good on a laptop. :) )
+(I mean if it runs well on a phone, I expect a ported version to SteamVR I suspect it would run good on a laptop. 😄  )
