@@ -4,7 +4,7 @@
 
 ## Where is iOS on that list?
 1. Googles ARCore does not have very good support for iOS as of yet.
-2. I also do not have a mac to compile with and play test. Nor do I have an I phone.
+2. I also do not have a mac to compile with and play test; nor do I have an I phone.
 
 ## How well optimized is the game for the specific platforms?
 
